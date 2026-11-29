@@ -1,0 +1,10 @@
+08:55:36 192.168.0.1 GET /TheApplication/WebResource.axd 200
+08:55:37 12.34.56.78 GET /index.html 200
+08:55:38 23.45.67.89 POST /login 200
+08:55:39 12.34.56.78 GET /style.css 200
+08:55:40 123.245.167.289 GET /images/logo.png 200
+08:55:41 23.45.67.89 GET /index.html 200
+08:55:42 12.34.56.78 GET /script.js 200
+08:55:43 192.168.0.1 POST /login 404
+08:55:44 123.245.167.289 GET /index.html 200
+08:55:45 12.34.56.78 GET /contact.html 200
